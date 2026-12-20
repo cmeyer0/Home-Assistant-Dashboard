@@ -1,0 +1,6 @@
+{
+  "name": "Oakridge Home Control",
+  "description": "A Control4-inspired Home Assistant dashboard for lighting, multi-room audio, security, cameras, climate, and Lovelace YAML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
